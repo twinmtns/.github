@@ -6,8 +6,8 @@ Please do **not** open a public issue for security problems.
 
 Report vulnerabilities privately, either:
 
-- through GitHub's **"Report a vulnerability"** button in the repository's **Security** tab (when available), or
-- by email to **tasterc@proton.me** with the subject line `[SECURITY] <repository name>`.
+- by email to **git@twinmtns.com** with the subject line `[SECURITY] <repository name>`, or
+- through GitHub's **"Report a vulnerability"** button in the repository's **Security** tab (when available).
 
 Please include:
 
