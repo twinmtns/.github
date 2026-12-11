@@ -1,0 +1,45 @@
+name: Actions security
+
+# Required on every repository of the organization through the "require-actions-security" ruleset. It lints the
+# pull request's GitHub Actions workflows (actionlint) and audits them and the Dependabot configuration for security
+# problems (zizmor). Repositories without a .github/ folder pass straight away.
+on:
+  pull_request:
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: Actions security
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install actionlint and zizmor
+        run: python -m pip install "actionlint-py==1.7.12.25" "zizmor==1.33.1"
+
+      - name: actionlint
+        shell: bash
+        run: |
+          shopt -s nullglob
+          files=(.github/workflows/*.yml .github/workflows/*.yaml)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No workflows to lint."
+            exit 0
+          fi
+          actionlint -color "${files[@]}"
+
+      - name: zizmor
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -d .github ]; then
+            echo "No .github folder to audit."
+            exit 0
+          fi
+          zizmor --format=github .github/
