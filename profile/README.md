@@ -50,11 +50,12 @@
 | Area | Choice |
 |---|---|
 | **Language** | Modern C++ (C++23), CMake presets, vcpkg |
-| **Rendering** | Vulkan and Direct3D 12 behind a common rendering interface |
-| **World** | Entity–component–system scenes |
+| **Rendering** | Vulkan 1.4, Slang shaders |
+| **World** | EnTT entity–component–system, JSON scenes |
 | **Physics** | Jolt Physics |
 | **Scripting** | Luau, with hot reload |
-| **Platforms** | Windows and Linux |
+| **Editor** | Dear ImGui, docking layout |
+| **Platforms** | Windows (primary) and Linux, through SDL3 |
 
 </details>
 
@@ -67,12 +68,15 @@
 - [x] **M1** — Window and first triangle
 - [x] **M2** — Meshes and camera
 - [x] **M3** — ECS and scenes
-- [ ] **M4** — Physics &nbsp;← *we are here*
-- [ ] **M5** — Audio
-- [ ] **M6** — Editor
-- [ ] **M7** — Scripting
-- [ ] **M8** — Renderer depth
-- [ ] **M8b** — Ray tracing
+- [x] **M4** — Physics
+- [x] **M5** — Audio
+- [x] **M6** — Editor
+- [x] **M7** — Scripting
+- [ ] **M6b** — Editor redesign &nbsp;· *in progress*
+- [ ] **M8** — Renderer depth: PBR, shadows, HDR, frame graph &nbsp;· *in progress*
+- [ ] **M8b** — Ray tracing &nbsp;← *we are here*
+- [ ] **M8c** — Virtual geometry
+- [ ] **M8d** — Open worlds, about 16 km across
 - [ ] **M9** — Packaging
 
 </details>

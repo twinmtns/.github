@@ -50,11 +50,12 @@
 | Domaine | Choix |
 |---|---|
 | **Langage** | C++ moderne (C++23), presets CMake, vcpkg |
-| **Rendu** | Vulkan et Direct3D 12 derrière une interface de rendu commune |
-| **Monde** | Scènes en entités-composants-systèmes (ECS) |
+| **Rendu** | Vulkan 1.4, shaders Slang |
+| **Monde** | Entités-composants-systèmes avec EnTT, scènes en JSON |
 | **Physique** | Jolt Physics |
 | **Scripts** | Luau, avec rechargement à chaud |
-| **Plateformes** | Windows et Linux |
+| **Éditeur** | Dear ImGui, interface ancrable |
+| **Plateformes** | Windows (principale) et Linux, via SDL3 |
 
 </details>
 
@@ -67,12 +68,15 @@
 - [x] **M1** — Fenêtre et premier triangle
 - [x] **M2** — Maillages et caméra
 - [x] **M3** — ECS et scènes
-- [ ] **M4** — Physique &nbsp;← *nous en sommes là*
-- [ ] **M5** — Audio
-- [ ] **M6** — Éditeur
-- [ ] **M7** — Scripts
-- [ ] **M8** — Rendu avancé
-- [ ] **M8b** — Ray tracing
+- [x] **M4** — Physique
+- [x] **M5** — Audio
+- [x] **M6** — Éditeur
+- [x] **M7** — Scripts
+- [ ] **M6b** — Refonte de l’éditeur &nbsp;· *en cours*
+- [ ] **M8** — Rendu avancé : PBR, ombres, HDR, frame graph &nbsp;· *en cours*
+- [ ] **M8b** — Ray tracing &nbsp;← *nous en sommes là*
+- [ ] **M8c** — Géométrie virtuelle
+- [ ] **M8d** — Mondes ouverts, d’environ 16 km de côté
 - [ ] **M9** — Packaging
 
 </details>
