@@ -1,7 +1,12 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.webp">
+  <img alt="Inside a wooden box: somebody in a green hat, a red door, a lamp and a mess. The box turns and everything falls into the next room." src="./assets/banner.webp" width="100%">
+</picture>
+
 <h1>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.webp">
-    <img alt="Twin Mountains Interactive" src="./assets/banner.webp" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
+    <img alt="Twin Mountains Interactive" src="./assets/logo-light.svg" width="360">
   </picture>
 </h1>
 
