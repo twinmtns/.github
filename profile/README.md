@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.webp">
-  <img alt="Inside a wooden box: somebody in a green hat, a red door, a lamp and a mess. The box turns and everything falls into the next room." src="./assets/banner.webp" width="100%">
+  <img alt="Inside a wooden box: somebody in a green hat, a red door, a lamp and a mess. The box turns and everything falls into the next room." src="./assets/banner.gif" width="100%">
 </picture>
 
 <h1>
